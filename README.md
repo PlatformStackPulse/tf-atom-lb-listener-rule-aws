@@ -24,7 +24,7 @@ Terraform atom module that manages a single **AWS Application Load Balancer list
 
 ```hcl
 module "api_listener_rule" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-lb-listener-rule-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-lb-listener-rule-aws.git?ref=v1.1.0"
 
   # tf-label context
   namespace = "eg"
